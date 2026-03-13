@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio of Faris Alshahrany - CS Student & Developer">
+    <title>Faris Alshahrany | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">FA.</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#github-repos">GitHub</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Nav Overlay -->
+        <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="container">
+            <div class="hero-content animate-on-scroll fade-in">
+                <p class="greeting" id="greeting">Hello, I'm</p>
+                <h1>Faris Alshahrany</h1>
+                <p class="tagline">CS Student driven by curiosity and a love for problem-solving.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image animate-on-scroll fade-in">
+                <img src="assets/images/profile.jpg" alt="Faris Alshahrany" class="profile-img">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container">
+            <h2 class="section-title animate-on-scroll fade-in">About Me</h2>
+            <div class="about-content animate-on-scroll slide-in-left">
+                <div class="about-text">
+                    <p>
+                        I'm passionate about computer science in all its forms — from low-level systems to high-level
+                        theory.
+                        I enjoy learning new concepts, solving problems, and understanding how things work under the
+                        hood.
+                    </p>
+                    <p>
+                        I'm not focused on just one area yet — I'm driven by curiosity and excited to keep exploring the
+                        full scope of the field.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section (NEW) -->
+        <section id="skills" class="container">
+            <h2 class="section-title animate-on-scroll fade-in">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category animate-on-scroll slide-in-left" data-delay="0">
+                    <button class="skill-header" aria-expanded="false">
+                        <div class="skill-header-left">
+                            <i class="fas fa-code"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <i class="fas fa-chevron-down skill-toggle-icon"></i>
+                    </button>
+                    <div class="skill-body">
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C / C++</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-on-scroll slide-in-left" data-delay="100">
+                    <button class="skill-header" aria-expanded="false">
+                        <div class="skill-header-left">
+                            <i class="fas fa-layer-group"></i>
+                            <h3>Frameworks & Libraries</h3>
+                        </div>
+                        <i class="fas fa-chevron-down skill-toggle-icon"></i>
+                    </button>
+                    <div class="skill-body">
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="65"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaFX</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="55"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-on-scroll slide-in-left" data-delay="200">
+                    <button class="skill-header" aria-expanded="false">
+                        <div class="skill-header-left">
+                            <i class="fas fa-tools"></i>
+                            <h3>Tools & Technologies</h3>
+                        </div>
+                        <i class="fas fa-chevron-down skill-toggle-icon"></i>
+                    </button>
+                    <div class="skill-body">
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Linux / CLI</span>
+                            <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (ENHANCED) -->
+        <section id="projects" class="container">
+            <h2 class="section-title animate-on-scroll fade-in">Projects</h2>
+
+            <!-- Project Search Bar (NEW) -->
+            <div class="search-container animate-on-scroll fade-in">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" id="project-search" placeholder="Search projects..." aria-label="Search projects">
+                    <button id="search-clear" class="search-clear hidden" aria-label="Clear search">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <article class="project-card animate-on-scroll slide-in-left" data-tags="meal planning cooking recipes">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-utensils"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Hakeem</h3>
+                        <p>A smart meal-planning application that organizes recipes into structured cooking flows,
+                            auto-generates consolidated shopping lists, and provides step-by-step guidance through prep
+                            and cooking — making the entire process more efficient and less wasteful.</p>
+                    </div>
+                </article>
+                <article class="project-card animate-on-scroll slide-in-right" data-tags="social network java javafx messaging">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-users"></i></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>FaceLite</h3>
+                        <p>A social networking platform built with Java and JavaFX that enables users to send and manage
+                            friend requests, exchange messages, and discover mutual connections — demonstrating core
+                            concepts of graph-based data structures and desktop UI development.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Empty State (NEW) -->
+            <div id="no-projects-message" class="empty-state hidden">
+                <i class="fas fa-search"></i>
+                <p>No projects found matching your search.</p>
+                <button id="clear-search-btn" class="btn btn-secondary">Clear Search</button>
+            </div>
+        </section>
+
+        <!-- GitHub Repos Section (NEW) -->
+        <section id="github-repos" class="container">
+            <h2 class="section-title animate-on-scroll fade-in">
+                <i class="fab fa-github"></i> GitHub Repos
+            </h2>
+            <p class="section-subtitle animate-on-scroll fade-in">My latest public repositories, fetched live from GitHub.</p>
+
+            <!-- Loading State -->
+            <div id="repos-loading" class="loading-state">
+                <div class="spinner"></div>
+                <p>Loading repositories...</p>
+            </div>
+
+            <!-- Error State -->
+            <div id="repos-error" class="error-state hidden">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p id="repos-error-message">Failed to load repositories.</p>
+                <button id="repos-retry" class="btn btn-secondary">
+                    <i class="fas fa-redo"></i> Try Again
+                </button>
+            </div>
+
+            <!-- Repos Grid -->
+            <div id="repos-grid" class="repos-grid hidden"></div>
+        </section>
+
+        <!-- Contact Section (ENHANCED) -->
+        <section id="contact" class="container">
+            <h2 class="section-title animate-on-scroll fade-in">Get In Touch</h2>
+            <div class="contact-wrapper animate-on-scroll slide-in-left">
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                        <span class="form-error" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        <span class="form-error" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required
+                            placeholder="How can I help you?"></textarea>
+                        <span class="form-error" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text-content">Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Faris Alshahrany. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/FarisKFUPM" aria-label="GitHub" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/faris-alshahrany-466bba29b/" aria-label="LinkedIn"
+                    target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button (NEW) -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
