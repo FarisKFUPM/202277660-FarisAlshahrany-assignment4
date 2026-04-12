@@ -1,7 +1,7 @@
-# Technical Documentation — Assignment 2
+# Technical Documentation — Assignment 3
 
 ## Overview
-This document details the technical implementation of the interactive portfolio website, building upon Assignment 1. The project is a static website enhanced with dynamic JavaScript features, external API integration, and modern CSS animations.
+This document details the technical implementation of the interactive portfolio website, building upon Assignment 2. The project is a static website enhanced with dynamic JavaScript features, external API integration, and modern CSS animations.
 
 ## Architecture
 - **HTML5** — Semantic structure with accessibility attributes (`aria-expanded`, `aria-label`, `novalidate`)

@@ -1,4 +1,4 @@
-# AI Usage Report — Assignment 2
+# AI Usage Report — Assignment 3
 
 ## AI Tools Used
 
@@ -10,7 +10,7 @@
 
 ### 1. Feature Planning & Architecture
 **Tool:** Gemini (Antigravity)  
-**What I asked:** How to structure the new interactive features for Assignment 2 while building on the existing Assignment 1 codebase.  
+**What I asked:** How to structure the new advanced features for Assignment 3 while building on the existing Assignment 2 codebase.  
 **AI Output:** Suggested an implementation plan covering project search/filter, GitHub API integration, Intersection Observer for scroll animations, and toast notifications for form feedback.  
 **My Modifications:** Reviewed the plan, adjusted feature scope (removed overly complex features), and ensured the approach fit the assignment requirements. Selected which specific interactive features to implement based on grading criteria.
 

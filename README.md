@@ -1,8 +1,8 @@
-# Assignment 2 – Interactive Portfolio
+# Assignment 3 – Advanced Functionality
 
-A responsive, interactive personal portfolio website built with HTML, CSS, and JavaScript. This project enhances [Assignment 1](https://github.com/FarisKFUPM/202277660-Faris-assignment1) by adding dynamic features, data handling, animations, and comprehensive error handling.
+A responsive, interactive personal portfolio website built with HTML, CSS, and JavaScript. This project enhances [Assignment 2](https://github.com/FarisKFUPM/202277660-FarisAlshahrany-assignment2) by adding dynamic features, data handling, animations, and comprehensive error handling.
 
-> **Live Demo:** [View on GitHub Pages](https://FarisKFUPM.github.io/202277660-FarisAlshahrany-assignment2/)
+> **Live Demo:** [View on GitHub Pages](https://FarisKFUPM.github.io/202277660-FarisAlshahrany-assignment3/)
 
 ---
 
@@ -21,13 +21,13 @@ A responsive, interactive personal portfolio website built with HTML, CSS, and J
 
 ## Features
 
-### Core (from Assignment 1)
+### Core (from previous assignments)
 - **Responsive Design** — Adapts to desktop, tablet, and mobile using Flexbox, Grid, and media queries
 - **Dark/Light Mode** — Theme toggle with `localStorage` persistence
 - **Dynamic Greeting** — Time-based greeting message (Good Morning / Afternoon / Evening)
 - **Smooth Scrolling** — All anchor links scroll smoothly to their target sections
 
-### New in Assignment 2
+### New in Assignment 3
 
 | Feature | Assignment Requirement | Description |
 |---------|----------------------|-------------|
@@ -47,7 +47,7 @@ A responsive, interactive personal portfolio website built with HTML, CSS, and J
 ## Project Structure
 
 ```
-202277660-FarisAlshahrany-assignment2/
+202277660-FarisAlshahrany-assignment3/
 ├── index.html                          # Main HTML page (single-page layout)
 ├── css/
 │   └── styles.css                      # All styles, animations, themes, and responsive design
@@ -76,12 +76,12 @@ A responsive, interactive personal portfolio website built with HTML, CSS, and J
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/FarisKFUPM/202277660-FarisAlshahrany-assignment2.git
+   git clone https://github.com/FarisKFUPM/202277660-FarisAlshahrany-assignment3.git
    ```
 
 2. **Navigate to the project directory:**
    ```bash
-   cd 202277660-FarisAlshahrany-assignment2
+   cd 202277660-FarisAlshahrany-assignment3
    ```
 
 3. **Open `index.html` in your browser:**
