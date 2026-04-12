@@ -205,7 +205,7 @@ nav { display: flex; justify-content: space-between; align-items: center; paddin
     border: 1px solid var(--border-color);
 }
 .project-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); }
-.project-card.card-hidden { opacity: 0; transform: scale(0.95); position: absolute; pointer-events: none; }
+.project-card.card-hidden { display: none !important; }
 .project-image {
     height: 200px; background: linear-gradient(135deg, var(--border-color), var(--surface-color));
     display: flex; align-items: center; justify-content: center;
