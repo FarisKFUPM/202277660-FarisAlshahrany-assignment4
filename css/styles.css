@@ -318,9 +318,62 @@ nav { display: flex; justify-content: space-between; align-items: center; paddin
 .back-to-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
 .back-to-top:hover { transform: translateY(-3px); box-shadow: var(--shadow-xl); }
 
+/* Welcome Modal (Assignment 3) */
+.modal-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(6px);
+    z-index: 3000; display: flex; align-items: center; justify-content: center;
+    animation: modalFadeIn 0.4s ease;
+}
+.modal-overlay.hidden { display: none !important; }
+@keyframes modalFadeIn { from { opacity: 0; } to { opacity: 1; } }
+.modal-card {
+    background-color: var(--surface-color); border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg); padding: 2.5rem; max-width: 440px; width: 90%;
+    box-shadow: var(--shadow-xl); text-align: center;
+    animation: modalSlideUp 0.4s ease;
+}
+@keyframes modalSlideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+.modal-card h2 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+.modal-card h2 i { color: var(--primary-color); margin-right: 0.5rem; }
+.modal-card > p { color: var(--text-muted); margin-bottom: 1.5rem; }
+.modal-input-group { margin-bottom: 1.5rem; text-align: left; }
+.modal-input-group input {
+    width: 100%; padding: 0.8rem; border-radius: var(--radius-md);
+    border: 2px solid var(--border-color); background-color: var(--bg-color);
+    color: var(--text-color); font-family: inherit; font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+.modal-input-group input:focus { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+.modal-input-group input.input-error { border-color: var(--error-color); }
+.modal-actions { display: flex; gap: 0.75rem; justify-content: center; }
+.modal-actions .btn { flex: 1; }
+
+/* Sort Dropdown (Assignment 3) */
+.search-container { max-width: 600px; }
+.search-sort-row { display: flex; gap: 0.75rem; align-items: center; }
+.search-sort-row .search-input-wrapper { flex: 1; }
+.sort-wrapper { display: flex; align-items: center; gap: 0.5rem; }
+.sort-label { color: var(--text-muted); font-size: 1rem; display: flex; align-items: center; }
+#project-sort {
+    padding: 0.7rem 0.9rem; border: 2px solid var(--border-color); border-radius: var(--radius-md);
+    background-color: var(--surface-color); color: var(--text-color);
+    font-family: inherit; font-size: 0.9rem; cursor: pointer;
+    transition: border-color 0.3s, box-shadow 0.3s; appearance: auto;
+}
+#project-sort:focus { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+
+/* Session Timer */
+.session-timer {
+    font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0;
+    display: flex; align-items: center; gap: 0.4rem;
+}
+.session-timer i { font-size: 0.8rem; }
+
 /* Footer */
 footer { background-color: var(--surface-color); border-top: 1px solid var(--border-color); margin-top: 4rem; padding: 2rem 0; }
 .footer-content { display: flex; justify-content: space-between; align-items: center; }
+.footer-left p:first-child { margin-bottom: 0.25rem; }
 .social-links { display: flex; gap: 1.5rem; }
 .social-links a { font-size: 1.2rem; color: var(--text-muted); transition: color 0.3s, transform 0.3s; }
 .social-links a:hover { color: var(--primary-color); transform: translateY(-2px); }
@@ -351,6 +404,11 @@ footer { background-color: var(--surface-color); border-top: 1px solid var(--bor
     .profile-img { width: 200px; height: 200px; margin-bottom: 2rem; }
     .skills-grid, .projects-grid, .repos-grid { grid-template-columns: 1fr; }
     .footer-content { flex-direction: column; gap: 1rem; text-align: center; }
+    .session-timer { justify-content: center; }
+    .search-sort-row { flex-direction: column; }
+    .sort-wrapper { width: 100%; justify-content: center; }
+    #project-sort { width: 100%; }
+    .modal-card { padding: 1.5rem; }
     .toast { max-width: calc(100vw - 3rem); }
     .toast-container { left: 1rem; right: 1rem; }
 }

@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ==========================================
-    // 2. Dynamic Greeting (time-based)
+    // 2. Dynamic Greeting (time-based + visitor name)
     // ==========================================
     const greetingElement = document.getElementById('greeting');
     const hour = new Date().getHours();
@@ -44,7 +44,14 @@ document.addEventListener('DOMContentLoaded', () => {
     } else {
         greetingText = 'Good Evening';
     }
-    greetingElement.textContent = `${greetingText}, I'm`;
+
+    // Check if visitor name is saved in localStorage
+    const savedVisitorName = localStorage.getItem('visitorName');
+    if (savedVisitorName) {
+        greetingElement.textContent = `${greetingText}, ${savedVisitorName}! I'm`;
+    } else {
+        greetingElement.textContent = `${greetingText}, I'm`;
+    }
 
     // ==========================================
     // 3. Mobile Navigation Menu
@@ -160,6 +167,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
     searchClear.addEventListener('click', clearSearch);
     clearSearchBtn.addEventListener('click', clearSearch);
+
+    // ==========================================
+    // 5b. Project Sorting (Assignment 3 — Complex Logic)
+    // ==========================================
+    const sortSelect = document.getElementById('project-sort');
+
+    function sortProjects(criteria) {
+        const cards = Array.from(projectsGrid.querySelectorAll('.project-card'));
+
+        cards.sort((a, b) => {
+            switch (criteria) {
+                case 'name-asc':
+                    return a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent);
+                case 'name-desc':
+                    return b.querySelector('h3').textContent.localeCompare(a.querySelector('h3').textContent);
+                case 'date-newest':
+                    return new Date(b.dataset.date) - new Date(a.dataset.date);
+                case 'date-oldest':
+                    return new Date(a.dataset.date) - new Date(b.dataset.date);
+                default: // default order
+                    return parseInt(a.dataset.order) - parseInt(b.dataset.order);
+            }
+        });
+
+        // Re-append sorted cards to the grid
+        cards.forEach(card => projectsGrid.appendChild(card));
+    }
+
+    sortSelect.addEventListener('change', (e) => {
+        sortProjects(e.target.value);
+    });
 
     // ==========================================
     // 6. GitHub API — Fetch & Display Repos
@@ -401,4 +439,77 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    // ==========================================
+    // 12. Welcome Modal (Assignment 3 — State Management)
+    // ==========================================
+    const welcomeModal = document.getElementById('welcome-modal');
+    const visitorNameInput = document.getElementById('visitor-name-input');
+    const visitorNameError = document.getElementById('visitor-name-error');
+    const modalSaveBtn = document.getElementById('modal-save');
+    const modalSkipBtn = document.getElementById('modal-skip');
+
+    // Show modal only if visitor hasn't set their name yet
+    if (!localStorage.getItem('visitorName') && !sessionStorage.getItem('modalDismissed')) {
+        // Delay slightly so page loads first
+        setTimeout(() => {
+            welcomeModal.classList.remove('hidden');
+            visitorNameInput.focus();
+        }, 800);
+    }
+
+    function closeModal() {
+        welcomeModal.classList.add('hidden');
+    }
+
+    modalSaveBtn.addEventListener('click', () => {
+        const name = visitorNameInput.value.trim();
+        if (name.length < 2) {
+            visitorNameError.textContent = 'Please enter at least 2 characters.';
+            visitorNameError.classList.add('visible');
+            visitorNameInput.classList.add('input-error');
+            return;
+        }
+        // Save to localStorage and update greeting
+        localStorage.setItem('visitorName', name);
+        greetingElement.textContent = `${greetingText}, ${name}! I'm`;
+        showToast(`Nice to meet you, ${name}! 👋`, 'success');
+        closeModal();
+    });
+
+    modalSkipBtn.addEventListener('click', () => {
+        sessionStorage.setItem('modalDismissed', 'true');
+        closeModal();
+    });
+
+    // Close modal on overlay click
+    welcomeModal.addEventListener('click', (e) => {
+        if (e.target === welcomeModal) {
+            sessionStorage.setItem('modalDismissed', 'true');
+            closeModal();
+        }
+    });
+
+    // Allow Enter key in modal input
+    visitorNameInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+            modalSaveBtn.click();
+        }
+    });
+
+    // ==========================================
+    // 13. Session Timer (Assignment 3 — Complex Logic)
+    // ==========================================
+    const sessionTimerEl = document.getElementById('session-timer');
+    const sessionStart = Date.now();
+
+    function updateSessionTimer() {
+        const elapsed = Math.floor((Date.now() - sessionStart) / 1000);
+        const minutes = Math.floor(elapsed / 60);
+        const seconds = elapsed % 60;
+        sessionTimerEl.textContent = `${minutes}m ${seconds}s`;
+    }
+
+    // Update every second
+    setInterval(updateSessionTimer, 1000);
 });
