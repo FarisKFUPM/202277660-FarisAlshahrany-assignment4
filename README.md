@@ -1,8 +1,8 @@
-# Assignment 3 – Advanced Functionality
+# Assignment 4 – Personal Web Application
 
-A responsive, interactive personal portfolio website built with HTML, CSS, and JavaScript. This project enhances [Assignment 2](https://github.com/FarisKFUPM/202277660-FarisAlshahrany-assignment2) by adding dynamic features, data handling, animations, and comprehensive error handling.
+A responsive, interactive personal portfolio website built with HTML, CSS, and JavaScript. This project represents the final stage of the portfolio development, bringing together all web development concepts into a polished, professional product.
 
-> **Live Demo:** [View on GitHub Pages](https://FarisKFUPM.github.io/202277660-FarisAlshahrany-assignment3/)
+> **Live Demo:** [View on GitHub Pages](https://FarisKFUPM.github.io/202277660-FarisAlshahrany-assignment4/)
 
 ---
 
@@ -27,27 +27,24 @@ A responsive, interactive personal portfolio website built with HTML, CSS, and J
 - **Dynamic Greeting** — Time-based greeting message (Good Morning / Afternoon / Evening)
 - **Smooth Scrolling** — All anchor links scroll smoothly to their target sections
 
-### New in Assignment 3
+### New in Assignment 4 (Innovation & Polish)
 
-| Feature | Assignment Requirement | Description |
-|---------|----------------------|-------------|
-| 🔍 **Project Search & Filter** | Dynamic Content (§2) | Live search bar that filters projects as you type; shows "No projects found" empty state when no matches exist |
-| 🎯 **Expandable Skills Section** | Dynamic Content (§2) | Three clickable skill categories (Languages, Frameworks, Tools) that expand/collapse with animated progress bars |
-| 🐙 **GitHub API Integration** | Data Handling (§3) | Fetches and displays real GitHub repositories with loading spinner, error handling, and retry button |
-| 💾 **localStorage Persistence** | Data Handling (§3) | Dark/light theme preference saved and restored across sessions |
-| ✨ **Scroll Animations** | Animation (§4) | Sections fade-in and slide-in as you scroll using the Intersection Observer API |
-| 🎨 **Enhanced Hover Effects** | Animation (§4) | Gradient backgrounds on project cards, animated buttons with shine effect, smooth transitions |
-| 📝 **Enhanced Form Validation** | Error Handling (§5) | Real-time inline error messages on blur; email regex validation; animated toast notifications replace basic `alert()` |
-| ⚠️ **Loading/Error/Empty States** | Error Handling (§5) | Loading spinner for API calls, friendly error messages with retry, "No results" for empty search |
-| 📱 **Functional Mobile Menu** | UX Enhancement | Hamburger menu opens a slide-in navigation panel with overlay |
-| ⬆️ **Back to Top Button** | UX Enhancement | Floating button appears on scroll for easy navigation back to the top |
+| Feature | Description |
+|---------|-------------|
+| ⏳ **Education Timeline** | A new responsive, vertical timeline component detailing academic progression. |
+| ⌨️ **Dynamic Typing Animation** | An elegant typing effect in the hero section summarizing my roles. |
+| 🔍 **Project Search & Filter** | Live search bar that filters projects as you type; shows "No projects found" empty state when no matches exist. |
+| 🎯 **Expandable Skills Section** | Three clickable skill categories (Languages, Frameworks, Tools) that expand/collapse with animated progress bars. |
+| 🐙 **GitHub API Integration** | Fetches and displays real GitHub repositories with loading spinner, error handling, and retry button. |
+| 💾 **localStorage Persistence** | Dark/light theme preference saved and restored across sessions. |
+| ✨ **Scroll Animations** | Sections fade-in and slide-in as you scroll using the Intersection Observer API. |
 
 ---
 
 ## Project Structure
 
 ```
-202277660-FarisAlshahrany-assignment3/
+202277660-FarisAlshahrany-assignment4/
 ├── index.html                          # Main HTML page (single-page layout)
 ├── css/
 │   └── styles.css                      # All styles, animations, themes, and responsive design
@@ -76,12 +73,12 @@ A responsive, interactive personal portfolio website built with HTML, CSS, and J
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/FarisKFUPM/202277660-FarisAlshahrany-assignment3.git
+   git clone https://github.com/FarisKFUPM/202277660-FarisAlshahrany-assignment4.git
    ```
 
 2. **Navigate to the project directory:**
    ```bash
-   cd 202277660-FarisAlshahrany-assignment3
+   cd 202277660-FarisAlshahrany-assignment4
    ```
 
 3. **Open `index.html` in your browser:**
