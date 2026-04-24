@@ -5,5 +5,3 @@ node_modules/
 .vscode/
 .idea/
 
-# Ignore large videos
-presentation/demo-video.mp4
